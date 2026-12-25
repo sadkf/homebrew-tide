@@ -2,7 +2,8 @@ cask "tide" do
   version "1.4.218"
   sha256 "4f565d09235a7cabe4de15988f68d62f22743a29559f3e0179dd9bd264bf467c"
 
-  url "https://tide.wwccdd.site/downloads/Tide-macOS-arm64.dmg?v=#{version}"
+  url "https://cnb.cool/sadkf/tide-releases/-/releases/download/v#{version}/Tide-macOS-arm64.dmg",
+      verified: "cnb.cool/sadkf/tide-releases/"
   name "Tide"
   desc "Parallel desktop workspace for Claude Code, Codex, and Git worktrees"
   homepage "https://tide.wwccdd.site/"
